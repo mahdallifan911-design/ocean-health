@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ocean Health journal</title>
+<meta name="claude:search" content="Website of the open access journal Ocean Health. Readers browse issues in a cover carousel, open articles with an outline, figures, tables and references, search the journal, and save articles as PDF. Includes editorial board, author information and submissions pages. Blue gradient masthead, sticky menu, serif headings. Issues and articles shown are samples.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="logo.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,600;1,400&family=Inter:ital,wght@0,400;0,600;1,400&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#journal">Skip to content</a>
+<header id="top">
+  <a class="disc" href="#journal" aria-label="Ocean Health home"><img src="logo.png" alt="Torgas logo"></a>
+  <div><p class="name">Ocean Health</p><p class="sub">Open Access Journal, ISSN to be assigned</p></div>
+</header>
+<nav id="nav" aria-label="Main">
+  <button id="menu" aria-expanded="false" aria-controls="links">Menu</button>
+  <ul id="links">
+    <li><a href="#journal" data-v="journal"><img src="logo.png" alt="">The Journal</a></li>
+    <li><a href="#issues" data-v="issues">Issues</a><ul><li><a href="#issues" id="current">Current Issue</a></li></ul></li>
+    <li><a href="#board" data-v="board">Editorial Board</a></li>
+    <li><a href="#information" data-v="information">Information for Authors</a>
+      <ul><li><a href="#guidelines">Submissions</a></li><li><a href="#publication-fees">Publication Fees</a></li><li><a href="#publication-policies">Publication Policies</a></li><li><a href="#contact">Contact</a></li></ul></li>
+    <li><a href="#submissions" data-v="submissions">Submissions</a></li>
+    <li><button id="find" aria-expanded="false" aria-controls="search">Search</button></li>
+  </ul>
+</nav>
+<div id="search" hidden>
+  <label for="q">Search articles, authors, keywords and pages</label>
+  <input id="q" type="search" autocomplete="off" placeholder="Try mangrove or water quality">
+  <div id="hits" aria-live="polite"></div>
+</div>
+
+<main>
+<section data-view="journal">
+  <h1>Ocean Health</h1>
+  <p><i>Ocean Health</i> is an international, peer-reviewed, open access journal for research on the condition of the sea and the people who depend on it. The journal publishes research papers, reviews, short communications and survey records on marine ecosystems, coastal conservation, pollution, blue carbon, fisheries, ocean technology and ocean governance.</p>
+  <p>We welcome work that joins disciplines: ecology with engineering, monitoring with policy, laboratory results with community knowledge. Studies from tropical and archipelagic seas are particularly encouraged, alongside work from every other ocean region.</p>
+  <p><i>Ocean Health</i> is published by:</p>
+  <address><b>Publisher name to be confirmed</b><br>Institution and postal address to be added</address>
+  <p>Peer review is the responsibility of the editorial board.</p>
+  <h2>Editorial introduction</h2>
+  <h3>Why a journal of ocean health?</h3>
+  <p>The word health is useful because it asks two questions at once. What condition is the ocean in, and what does that condition mean for those who live with it? A reef can be measured by its coral cover, an estuary by its oxygen, a fishery by its catch. None of these numbers is enough alone.</p>
+  <p>This journal exists to bring those measurements together. We look for studies that state clearly what was measured, how certain the result is, and who can act on it. Negative results, long monitoring records and careful replications are as welcome as new discoveries.</p>
+  <p>Every article is free to read. Authors keep their copyright, and data should be shared wherever that is safe and lawful, so that a survey made in one bay can help the next.</p>
+  <p class="sign">The Editors, <i>Ocean Health</i></p>
+</section>
+
+<section data-view="issues" hidden>
+  <h1>Issues</h1>
+  <p class="jump"><label for="pick">Jump to issue:</label> <select id="pick"></select></p>
+  <div class="car"><button id="prev" aria-label="Newer issue">&#8249;</button><div id="track" tabindex="0" aria-label="Issue covers"></div><button id="next" aria-label="Older issue">&#8250;</button></div>
+  <div id="issue"></div>
+</section>
+
+<section data-view="article" hidden id="article"></section>
+
+<section data-view="board" hidden>
+  <h1>Editorial Board</h1>
+  <p class="note">Positions are laid out and ready. Names, affiliations and emails will be added once members confirm.</p>
+  <div id="people"></div>
+</section>
+
+<section data-view="information" hidden>
+  <h1>Information for Authors</h1>
+  <p class="note">Draft wording, to be approved by the editorial board before launch.</p>
+  <h3>Publication and access rights</h3>
+  <p>All articles are open access from the day of publication, with no subscription and no registration.</p>
+  <h3>User rights</h3>
+  <p>Proposed licence: Creative Commons Attribution 4.0 (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>). Readers may share and adapt the work if they credit the authors.</p>
+  <h3>Author rights</h3>
+  <p>Authors keep copyright and give the journal the right of first publication. The published version may be placed in any repository.</p>
+  <h3>Publishing schedule</h3>
+  <p>Three issues a year are planned. Accepted articles are assigned to the next open issue.</p>
+
+  <h2 id="guidelines">Submissions</h2>
+  <h3>Article types</h3>
+  <table class="stack"><thead><tr><th>Type</th><th>Suggested length</th><th>Purpose</th></tr></thead><tbody>
+  <tr><td>Research paper</td><td>5,000 to 8,000 words</td><td>Original findings with full methods</td></tr>
+  <tr><td>Review</td><td>6,000 to 10,000 words</td><td>Critical synthesis of a field</td></tr>
+  <tr><td>Short communication</td><td>Up to 3,000 words</td><td>Focused or preliminary results</td></tr>
+  <tr><td>Survey record</td><td>Up to 4,000 words</td><td>Field data, sites and monitoring series</td></tr></tbody></table>
+  <h3>Preparing the manuscript</h3>
+  <ul><li>Write in English, in a Word file, with numbered headings.</li><li>Include a title, full author names, affiliations, one corresponding email, and an ORCID for each author.</li><li>Give an abstract of up to 250 words and four to six keywords.</li><li>Place tables and figures near their first mention. Supply figures at 300 dpi or higher.</li><li>State funding, ethics approval, data availability and conflicts of interest.</li></ul>
+  <h3>References</h3>
+  <p>Cite in the text with numbers in square brackets, and list references in order of appearance with a DOI where one exists.</p>
+  <p class="ex">Halpern, B. S., et al. (2012). An index to assess the health and benefits of the global ocean. <i>Nature</i>, 488, 615-620.</p>
+  <h3>Review process</h3>
+  <ol><li>Editors check scope, format and originality.</li><li>At least two independent reviewers assess the paper.</li><li>Editors decide: accept, revise or decline.</li><li>Accepted papers are copy-edited, typeset and published online.</li></ol>
+  <p><a class="btn" href="#submissions">Go to submissions</a></p>
+
+  <h2 id="publication-fees">Publication Fees</h2>
+  <p>The publisher has not set a fee yet. The amount, or a statement that publication is free, will be shown here before the first call for papers. Fees never influence editorial decisions.</p>
+
+  <h2 id="publication-policies">Publication Policies</h2>
+  <h3>Editors</h3><p>Editors judge manuscripts on scholarly merit alone, keep submissions confidential, and step aside when they have a conflict of interest.</p>
+  <h3>Reviewers</h3><p>Reviewers give fair, reasoned and timely reports, keep the manuscript confidential, and declare any connection to the authors or the work.</p>
+  <h3>Authors</h3><p>Authors confirm that the work is original, is not under review elsewhere, credits its sources, and lists everyone who made a substantial contribution.</p>
+  <h3>Data</h3><p>Authors should be ready to share the data behind their results and keep them for a reasonable period after publication.</p>
+  <h3>Use of AI tools</h3><p>AI tools cannot be listed as authors. Any use in writing or analysis must be described, and the authors remain responsible for the content.</p>
+  <h3>Corrections and misconduct</h3><p>Authors who find a significant error should tell the editors promptly. The journal will publish a correction or retraction where needed, and will look into every credible concern.</p>
+</section>
+
+<section data-view="contact" hidden>
+  <h1>Contact</h1>
+  <p>Questions about the journal, a manuscript or access to this website go to the editorial office.</p>
+  <table class="stack"><thead><tr><th>Purpose</th><th>Contact</th></tr></thead><tbody><tr><td>Editorial office</td><td>Email to be added</td></tr><tr><td>Website and accessibility</td><td>Email to be added</td></tr><tr><td>Postal address</td><td>To be added</td></tr></tbody></table>
+  <p>Please read <a href="#information">Information for Authors</a> before you submit.</p>
+</section>
+
+<section data-view="submissions" hidden>
+  <h1>Submissions</h1>
+  <p><b>Online submission is not open yet.</b> Authors will register, upload manuscripts and follow the review through the journal's submission system.</p>
+  <h2>Get your manuscript ready</h2>
+  <p>Tick each item as you finish it.</p>
+  <div id="checks"></div>
+  <p id="ready" aria-live="polite"></p>
+  <p>Full instructions are in <a href="#guidelines">Information for Authors</a>.</p>
+</section>
+</main>
+
+<footer>
+  <p>&copy; 2026 Ocean Health. Proposed licence: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p>
+  <p>Preview website. Issues, authors and articles are samples, not published research.</p>
+  <p><a href="#contact">Contact</a></p>
+</footer>
+<div id="tip" role="tooltip" hidden></div>
+<dialog id="box" aria-label="Enlarged figure"><button id="shut">Close</button><div></div></dialog>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
