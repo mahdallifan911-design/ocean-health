@@ -43,6 +43,8 @@ p{margin:0 0 15px}li{margin-bottom:6px}nav li{margin:0}address{font-style:normal
 .cov{display:block;width:100%;height:auto;box-shadow:0 1px 8px #0005}
 table{width:100%;border-collapse:collapse;font-size:14px;margin:8px 0 22px}th,td{text-align:left;padding:9px 12px 9px 0;border-bottom:1px solid var(--line);vertical-align:top}th{border-bottom:2px solid #555;font-weight:600}caption{text-align:left;color:var(--soft);font-size:13px;padding-bottom:6px}
 
+.tpl{display:flex;flex-wrap:wrap;gap:14px 24px;align-items:center;justify-content:space-between;background:#f5f5f5;padding:18px 20px;margin:20px 0 8px}.tpl div{flex:1 1 280px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;background:#2f7ba3;color:#fff;text-decoration:none;font-weight:500}.btn:hover{background:#256688}
 .jump{text-align:center}select{min-height:40px;padding:0 10px;background:#fff;border:1px solid #888;font-size:16px}
 .car{display:grid;grid-template-columns:48px minmax(0,1fr) 48px;align-items:center;gap:16px}
 .car>button{height:90px;border:0;background:none;cursor:pointer}.car svg{fill:none}.car>button svg{width:18px;stroke:#444;stroke-width:4}.car>button:disabled{opacity:.2;cursor:default}

@@ -125,6 +125,14 @@ const savePDF = async (b, x, out) => {
   } catch { say('The PDF was not saved. Please try again.'); } finally { b.disabled = false; }
 };
 
+/* Template: a normal download on the website; the preview needs its own save */
+$$('[data-file]').forEach(l => l.onclick = async e => {
+  if (!window.claude?.use) return;
+  e.preventDefault(); const say = l.closest('.tpl').nextElementSibling;
+  try { const dl = await claude.use('downloads'); if (!dl) throw 0; const f = await fetch(l.getAttribute('href')); if (!f.ok) throw 0; await dl.save({ filename: 'Ocean-Health-Article-Template.docx', data: await f.blob() }); say.textContent = 'Template saved.'; }
+  catch { say.textContent = 'The template was not saved here. Please download it from the public website.'; }
+});
+
 /* Board and checklist */
 $('#people').innerHTML = BOARD.map(([r, l]) => `<h1>${r}</h1><div class="role">${l.map(p => `<p><b>${p[0]} ${p[1]}</b>${p[2]}<br>${p[3]}<br>${p[0].toLowerCase()}@example.org</p>`).join('')}</div>`).join('');
 $('#creds').innerHTML = [...new Map(CREDITS.map(c => [c[0], c])).values()].map(c => `<li>${c[0]}: ${CREDITS.filter(x => x[0] === c[0]).map((x, k) => `<a href="${x[1]}">photo ${k + 1}</a>`).join(', ')}</li>`).join('');
@@ -144,7 +152,7 @@ $('#hits').onclick = e => { if (e.target.closest('a')) setSearch(false); };
 addEventListener('keydown', e => { if (e.key === 'Escape') { setSearch(false); menu(false); tipOff(); } });
 
 /* Every page has its own #address */
-const inInfo = ['guidelines', 'publication-fees', 'publication-policies'];
+const inInfo = ['guidelines', 'template', 'publication-fees', 'publication-policies'];
 let first = true;
 const route = () => {
   const h = location.hash.slice(1), art = all.find(x => x.id === h), iss = ISSUES.find(i => i.id === h);
